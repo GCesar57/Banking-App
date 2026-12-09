@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="net.gironcesar.banking_app.BankingAppApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-08T02:20:54.360Z" hostname="CESARPC" time="6.685">
+  <properties/>
+  <testcase name="contextLoads()" classname="net.gironcesar.banking_app.BankingAppApplicationTests" time="0.432"/>
+  <system-out><![CDATA[20:20:54.632 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [net.gironcesar.banking_app.BankingAppApplicationTests]: BankingAppApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+20:20:54.776 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration net.gironcesar.banking_app.BankingAppApplication for test class net.gironcesar.banking_app.BankingAppApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.0)
+
+2026-12-07T20:20:55.417-06:00  INFO 16236 --- [banking-app] [    Test worker] n.g.b.BankingAppApplicationTests         : Starting BankingAppApplicationTests using Java 17.0.4.1 with PID 16236 (started by giron in C:\Users\giron\OneDrive\Documents\IdeaProjects\banking-app)
+2026-12-07T20:20:55.419-06:00  INFO 16236 --- [banking-app] [    Test worker] n.g.b.BankingAppApplicationTests         : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T20:20:56.507-06:00  INFO 16236 --- [banking-app] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07T20:20:56.597-06:00  INFO 16236 --- [banking-app] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 73 ms. Found 1 JPA repository interface.
+2026-12-07T20:20:57.273-06:00  INFO 16236 --- [banking-app] [    Test worker] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-07T20:20:57.386-06:00  INFO 16236 --- [banking-app] [    Test worker] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-07T20:20:58.175-06:00  INFO 16236 --- [banking-app] [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07T20:20:58.223-06:00  INFO 16236 --- [banking-app] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-07T20:20:58.430-06:00  INFO 16236 --- [banking-app] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2459333a
+2026-12-07T20:20:58.432-06:00  INFO 16236 --- [banking-app] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-07T20:20:58.499-06:00  WARN 16236 --- [banking-app] [    Test worker] org.hibernate.orm.core                   : HHH000511: The 5.7.36 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-07T20:20:58.525-06:00  INFO 16236 --- [banking-app] [    Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/banking_app?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.7.36
+	Default catalog/schema: banking_app/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07T20:20:59.486-06:00  INFO 16236 --- [banking-app] [    Test worker] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-07T20:20:59.545-06:00  INFO 16236 --- [banking-app] [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T20:20:59.654-06:00  INFO 16236 --- [banking-app] [    Test worker] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-07T20:20:59.937-06:00  WARN 16236 --- [banking-app] [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-07T20:21:00.581-06:00  INFO 16236 --- [banking-app] [    Test worker] n.g.b.BankingAppApplicationTests         : Started BankingAppApplicationTests in 5.585 seconds (process running for 7.469)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
